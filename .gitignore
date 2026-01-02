@@ -1,0 +1,15 @@
+# Ignore vector database
+chroma/
+
+# Ignore PDFs
+data/
+
+# Ignore generated outputs
+generated_paper/
+
+# Ignore local DB files
+*.sqlite3
+*.bin
+
+# Ignore virtual environment
+.venv/

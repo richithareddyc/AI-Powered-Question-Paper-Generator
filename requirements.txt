@@ -1,0 +1,28 @@
+# Core Web Framework
+flask>=2.3.0
+
+# LangChain ecosystem - RAG and LLM integration  
+langchain>=0.1.0
+langchain-community>=0.0.1
+langchain-chroma>=0.1.0
+langchain-ollama>=0.1.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# PDF Processing
+PyMuPDF>=1.23.0  # fitz
+pypdf>=3.0.0
+
+# Local LLM Integration
+ollama>=0.1.7
+
+# Text Processing
+langchain-text-splitters>=0.0.1
+
+# Optional: AI Image Captioning (commented out - large dependency)
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# Development/Testing (optional)
+pytest>=7.0.0

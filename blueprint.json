@@ -1,0 +1,34 @@
+{
+  "title": "CBSE Class 10 Science - Final MVP Blueprint",
+  "total_marks": 68,
+  "sections": [
+    {
+      "name": "Section A",
+      "type": "objective",
+      "marks_per_question": 1,
+      "count": 20,
+      "description": "Multiple Choice Questions (MCQ) - Very short answer"
+    },
+    {
+      "name": "Section B",
+      "type": "very_short_answer",
+      "marks_per_question": 2,
+      "count": 5,
+      "description": "Very short answer questions"
+    },
+    {
+      "name": "Section C",
+      "type": "short_answer",
+      "marks_per_question": 3,
+      "count": 6,
+      "description": "Short answer questions"
+    },
+    {
+      "name": "Section D",
+      "type": "long_answer",
+      "marks_per_question": 5,
+      "count": 4,
+      "description": "Long answer questions"
+    }
+  ]
+}
